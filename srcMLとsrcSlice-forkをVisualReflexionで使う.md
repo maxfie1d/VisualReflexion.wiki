@@ -1,12 +1,10 @@
-# 使い方
-
 Ubuntu 18.04 で確認しました。
 
 # 使用ツール
 
-- srcML https://github.com/MaxfieldWalker/srcml-fork
-- srcSlice https://github.com/MaxfieldWalker/srcslice-fork
-- Visual Reflexion https://github.com/MaxfieldWalker/VisualReflexion
+- srcML https://github.com/maxfie1d/srcml-fork
+- srcSlice https://github.com/maxfie1d/srcslice-fork
+- Visual Reflexion https://github.com/maxfie1d/VisualReflexion
 
 ## srcML
 
